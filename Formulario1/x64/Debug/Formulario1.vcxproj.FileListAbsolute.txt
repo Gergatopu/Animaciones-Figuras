@@ -1,0 +1,3 @@
+C:\Users\51934\source\repos\Formulario1\Formulario1\x64\Debug\Formulario1.vcxproj.AssemblyReference.cache
+C:\Users\51934\source\repos\Formulario1\Formulario1\x64\Debug\Formulario1.FrmFiguras.resources
+C:\Users\51934\source\repos\Formulario1\Formulario1\x64\Debug\Formulario1.vcxproj.GenerateResource.cache
